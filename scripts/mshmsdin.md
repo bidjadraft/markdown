@@ -17,7 +17,9 @@ proot-distro login ubuntu
 ```bash
 apt update
 ```
-
+```bash
+apt install ffmpeg -y
+```
 ```bash
 apt install python3 -y
 ```
