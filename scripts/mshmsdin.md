@@ -22,15 +22,16 @@ apt update
 apt install python3 -y
 ```
 
+```bash
 apt install nodejs -y
-
+```
+```bash
 apt install npm -y
-
+```
+```bash
 npm install -g sharp-cli
+```
 
-mkdir -p /usr/share/fonts
 
-cp /storage/emulated/0/YouTube_Upload/cut/items/fonts/ReadexPro-Bold.ttf /usr/share/fonts/
 
-python3 /storage/emulated/0/YouTube_Upload/cut/test.py
 
