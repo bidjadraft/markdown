@@ -35,7 +35,12 @@ apt install npm -y
 ```bash
 npm install -g sharp-cli
 ```
-
+```bash
+apt install librsvg2-bin -y
+```
+```bash
+pip install webrtcvad-wheels --break-system-packages
+```
 
 
 
